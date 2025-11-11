@@ -1,0 +1,17 @@
+C:\Users\Student\source\repos\userprog\userprog\bin\Debug\net8.0-windows\userprog.exe
+C:\Users\Student\source\repos\userprog\userprog\bin\Debug\net8.0-windows\userprog.deps.json
+C:\Users\Student\source\repos\userprog\userprog\bin\Debug\net8.0-windows\userprog.runtimeconfig.json
+C:\Users\Student\source\repos\userprog\userprog\bin\Debug\net8.0-windows\userprog.dll
+C:\Users\Student\source\repos\userprog\userprog\bin\Debug\net8.0-windows\userprog.pdb
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\userprog.Form1.resources
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\userprog.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\userprog.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\userprog.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\userprog.AssemblyInfo.cs
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\userprog.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\userprog.dll
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\refint\userprog.dll
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\userprog.pdb
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\userprog.genruntimeconfig.cache
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\ref\userprog.dll
+C:\Users\Student\source\repos\userprog\userprog\obj\Debug\net8.0-windows\userprog.main.resources
